@@ -1,0 +1,9 @@
+{
+  "owner": "Aranjmaa Lkhamaa",
+  "course": "Web Programming K0126_002",
+  "projects": [
+    { "name": "LIFEOS", "type": "team project", "url": "https://lkhamaa552.github.io/lifeos/" },
+    { "name": "Weather Dashboard", "type": "React + API", "url": "https://lkhamaa552.github.io/weather-dashboard/" },
+    { "name": "Portfolio App", "type": "React Router + GitHub API", "url": "https://lkhamaa552.github.io/portfolio-app/" }
+  ]
+}
